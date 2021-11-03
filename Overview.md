@@ -33,13 +33,15 @@ Check out the [Readme](../../blob/main/README.md)
 
 ## How to add samples?
 
-You can see how to add samples by checking out [Samples](Samples).
+You can see how to add samples by checking out [Samples](../Samples).
 
 ## Where to start?
 
-You can start with the overview of the [Software Architecture](/Architecture) of BTK.
-Alternatively you can look at the classes from the [Examples](/Examples) package.
-If you want to get right into testing the toolkit check out the description of the [BTK HoloLens 2 Prefab](/BTK-Hololens-2-Prefab).
+You can start with the overview of the [Software Architecture](../Architecture) of BTK.
+
+Alternatively you can look at the classes from the [Examples](../Examples) package.
+
+If you want to get right into testing the toolkit check out the description of the [BTK HoloLens 2 Prefab](../BTK-Hololens-2-Prefab).
 
 ## Terminology
 
@@ -53,8 +55,8 @@ If you want to get right into testing the toolkit check out the description of t
 Bouvet Toolkit replaces MRTK. To get started:
 
 1. Create a new scene and delete the camera.
-2. Add the [BTK Hololens 2 Prefab](/BTK-Hololens-2-Prefab) to the scene.
-3. Use the class [InputSettings](/InputSettings) on the child object InputManager to select what functionality is needed. The [Functionality Creator](/Functionality-Creator) script will generate the necessary prefabs.
+2. Add the [BTK Hololens 2 Prefab](../BTK-Hololens-2-Prefab) to the scene.
+3. Use the class [InputSettings](../InputSettings) on the child object InputManager to select what functionality is needed. The [Functionality Creator](../Functionality-Creator) script will generate the necessary prefabs.
 4. Use any examples/prefabs found to in the prefabs folder that you need.
-5. For your custom scripts: only access BTK using the events and public functions found in [InputManager](/InputManager). Either connect your scripts directly or save a reference to InputManager.Instance in the start method (NOT AWAKE).
-6. For debugging and using testing the application directly in the Unity Editor, read [BdkLogger](/Helper-classes#BdkLogger), [WASDMovement](/BTK-Hololens-2-Prefab#WASDMovement) and [MouseInteractions](/BTK-Hololens-2-Prefab#MouseInteractions)
+5. For your custom scripts: only access BTK using the events and public functions found in [InputManager](../InputManager). Either connect your scripts directly or save a reference to InputManager.Instance in the start method (NOT AWAKE).
+6. For debugging and using testing the application directly in the Unity Editor, read [BdkLogger](../Helper-classes#BdkLogger), [WASDMovement](../BTK-Hololens-2-Prefab#WASDMovement) and [MouseInteractions](../BTK-Hololens-2-Prefab#MouseInteractions)
