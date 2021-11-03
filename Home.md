@@ -48,7 +48,7 @@ If you want to get right into testing the toolkit check out the description of t
 - InputSettings: The class that toggles which functionality exists in the application.
 - InputSource: A class that holds a reference to all the different variables in an input source. There is only one of each input source.
 
-# TL;DR;
+## TL;DR;
 
 Bouvet Toolkit replaces MRTK. To get started:
 
