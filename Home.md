@@ -22,7 +22,7 @@ Fast facts:
 
 ## How to add BTK to Unity?
 
-Check out the [Readme](../)
+Check out the [Readme](../#readme)
 
 ## How to add samples?
 
