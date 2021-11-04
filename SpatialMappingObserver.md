@@ -1,0 +1,1 @@
+Spatial mapping observer is a class that allows the developer to toggle on the spatial map as part of the application. This will collide correctly with raycast and objects. The developer can decide whether the spatial map is visible or not, an what it looks like.

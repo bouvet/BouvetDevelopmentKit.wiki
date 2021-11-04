@@ -43,7 +43,7 @@ If you want to get right into testing the BDK check out the description of the [
 - InputSettings: The class that toggles which functionality exists in the application.
 - InputSource: A class that holds a reference to all the different variables in an input source. There is only one of each input source.
 
-## TL;DR;
+## TL;DR
 
 Bouvet Development Kit replaces MRTK. To get started:
 
