@@ -7,7 +7,7 @@ The description of the [Structs](Structs-and-enums) and [Helper classes](Helper-
 
 [InputManager](InputManager) is the main class of the application and is the access point for the developer to get access to the different input methods and attach their own classes to the action listeners of BTK.
 
-[InputManager](InputManager) has a reference to [VariableManager](VariableManager) and [InputSettings](InputSettings). These classes can be changed in the Inspector and the user can toggle which input methods should be active:
+[InputManager](InputManager) has a reference to [InputSettings](InputSettings) which can be changed in the Inspector and the user can toggle which input methods should be active:
 
 ![image.png](images/image-6c4c4d27-4cbc-44d0-8738-897690fdf804.png)
 

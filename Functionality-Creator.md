@@ -1,6 +1,6 @@
 # Overview
 
-Functionality Creator is a class that dynamically generates and deletes the necessary prefabs when you toggle functionality in [Input Settings](/InputSettings). Below is a picture of the class in the inspector. In this scenario the Interaction beam/Hand ray and head gaze cursor have been toggled off.
+Functionality Creator is a class that dynamically generates and deletes the necessary prefabs when you toggle functionality in [Input Settings](InputSettings). Below is a picture of the class in the inspector. In this scenario the Interaction beam/Hand ray and head gaze cursor have been toggled off.
 
 ![image.png](images/image-065a2cc0-ec80-4ecf-94d3-689b8572552b.png)
 

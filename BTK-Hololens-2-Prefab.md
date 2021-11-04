@@ -10,15 +10,15 @@ Lets start with the Hololens object. The Hololens object has a normal Camera com
 
 ### HololensTransformUpdate
 
-The HololensTransformUpdate script updates the position, rotation and forward vector of the Hololens each frame. Once it has updated these variables to its [Input Source](/Structs-and-enums#InputSource) it calls the [OnHololensTransformUpdated](/InputManager#OnHololensTransformUpdated) event in [InputManager](/InputManager).
+The HololensTransformUpdate script updates the position, rotation and forward vector of the Hololens each frame. Once it has updated these variables to its [Input Source](Structs-and-enums#InputSource) it calls the [OnHololensTransformUpdated](InputManager#OnHololensTransformUpdated) event in [InputManager](InputManager).
 
 ### MouseInteractions
 
 MouseInteractions is a script that allows the developer to test certain functionality in the Unity Editor without having to build to the HoloLens. The MouseInteractions simulate the HoloLens as well as the right hand Interaction Beam. The controls and actions that can be done are listed below:
 
 - RMB (hold): Holding the Right Mouse Button allows rotating the camera around the Y-axis and X-axis.
-- LMB (click): Clicking the Left Mouse Button calls the [InvokeTapped](/InputManager#InvokeTapped) function in [InputManager](/InputManager). This is a great way to test buttons that can be Air Tapped.
-- LMB(hold): Holding the Left Mouse Button calls the [InvokeInputDown](/InputManager#InvokeInputDown) function in [InputManager](/InputManager) as well as the BeginInteraction function if the user is looking at an Interactable object. As long as the button is held, it will also update this Interactable object. Upon release MouseInteractions calls the [InvokeInputUp](/InputManager#InvokeInputUp) function in [InputManager](/InputManager). This is a great way to test grabbing and moving around objects directly in the Unity Editor.
+- LMB (click): Clicking the Left Mouse Button calls the [InvokeTapped](InputManager#InvokeTapped) function in [InputManager](InputManager). This is a great way to test buttons that can be Air Tapped.
+- LMB(hold): Holding the Left Mouse Button calls the [InvokeInputDown](InputManager#InvokeInputDown) function in [InputManager](InputManager) as well as the BeginInteraction function if the user is looking at an Interactable object. As long as the button is held, it will also update this Interactable object. Upon release MouseInteractions calls the [InvokeInputUp](InputManager#InvokeInputUp) function in [InputManager](InputManager). This is a great way to test grabbing and moving around objects directly in the Unity Editor.
 
 ### WASDMovement
 
@@ -31,21 +31,21 @@ The WASDMovement script allows the developer to "fly" the Hololens/Camera around
 
 ### SystemMessageController
 
-[SystemMessageController](/Helper-classes#SystemMessageController) is a class that allows the developer to send notification messages to the user of the application. These messages appear in front of the user and are dynamically timed and removed after a while. See its own page for more information.
+[SystemMessageController](Helper-classes#SystemMessageController) is a class that allows the developer to send notification messages to the user of the application. These messages appear in front of the user and are dynamically timed and removed after a while. See its own page for more information.
 
 ### InputManager object
 
 ### InputManager
 
-[InputManager](/InputManager) is the class that the developer uses to access the different input methods from the HoloLens 2.
+[InputManager](InputManager) is the class that the developer uses to access the different input methods from the HoloLens 2.
 
 ### InputSettings
 
-[InputSettings](/InputSettings) is the class the developer uses to change which input sources and functionality is part of the application.
+[InputSettings](InputSettings) is the class the developer uses to change which input sources and functionality is part of the application.
 
 ### FunctionalityCreator
 
-[Functionality Creator](/Functionality-Creator) is the class that creates and destroys prefabs based on the settings set in InputSettings.
+[Functionality Creator](Functionality-Creator) is the class that creates and destroys prefabs based on the settings set in InputSettings.
 
 ### SpatialCoordinateSystemAccess
 
