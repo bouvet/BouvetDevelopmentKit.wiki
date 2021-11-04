@@ -50,6 +50,6 @@ Bouvet Development Kit replaces MRTK. To get started:
 1. Create a new scene and delete the camera.
 2. Add the [BTK Hololens 2 Prefab](BTK-Hololens-2-Prefab) to the scene.
 3. Use the class [InputSettings](InputSettings) on the child object InputManager to select what functionality is needed. The [Functionality Creator](../Functionality-Creator) script will generate the necessary prefabs.
-4. Use any examples/prefabs found to in the prefabs folder that you need.
+4. Use any examples/prefabs that you need. Prefabs are in the Prefabs folder and example scripts in Scripts/Runtime/Examples.
 5. For your custom scripts: only access BTK using the events and public functions found in [InputManager](InputManager). Either connect your scripts directly or save a reference to InputManager.Instance in the start method (NOT AWAKE).
 6. For debugging and using testing the application directly in the Unity Editor, read [BdkLogger](Helper-classes#BdkLogger), [WASDMovement](BTK-Hololens-2-Prefab#WASDMovement) and [MouseInteractions](BTK-Hololens-2-Prefab#MouseInteractions)
