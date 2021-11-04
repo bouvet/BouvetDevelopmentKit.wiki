@@ -1,6 +1,6 @@
 # Introduction
 
-There are several example classes part of BTK. These can be separated into three different categoriess: Hands, voice, head gaze and eye gaze. Example classes are found in Srcipts/Runitme/Examples.
+There are several example classes part of BTK. These can be separated into three different categories: Hands, voice, head gaze and eye gaze. Example classes are found in Scripts/Runtime/Examples.
 
 ## Hands
 
