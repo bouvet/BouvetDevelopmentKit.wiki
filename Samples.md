@@ -1,19 +1,3 @@
-- [Samples](#samples)
-  - [UI](#ui)
-    - [GlowInteractableButton](#glowinteractablebutton)
-    - [Floating Menu](#floating-menu)
-    - [Hand Menu](#hand-menu)
-    - [Clock Menu](#clock-menu)
-    - [Pinch Slider](#pinch-slider)
-    - [Color Slider](#color-slider)
-    - [Drape Menu](#drape-menu)
-  - [Holograms](#holograms)
-    - [Bounding box prefab](#bounding-box-prefab)
-    - [Bounding box frame prefab](#bounding-box-frame-prefab)
-    - [TwoHandInteractable](#twohandinteractable)
-
-# Samples
-
 You can find the samples package in the Package Manager. There are three different sample packages.
 
 - UI Prefabs: contains several different User Interface examples and menu systems.

@@ -1,13 +1,3 @@
-- [Software Architecture](#software-architecture)
-  - [Application starts - InputManager](#application-starts---inputmanager)
-  - [Generating input methods - InputManagerInternal](#generating-input-methods---inputmanagerinternal)
-    - [Hand tracking](#hand-tracking)
-    - [Voice recognition](#voice-recognition)
-    - [Eye tracking](#eye-tracking)
-    - [Head tracking](#head-tracking)
-
-# Software Architecture
-
 Bouvet Development Kit has an architecture separated into several sections. The goal of the toolkit has been to separate it as much as possible from Unity to not be broken by later updates. Lets go through each of the parts of the main architecture seen in the picture below. See the color coding of the different classes and structs in the bottom left.
 ![image.png](images/image-96493e54-85f8-4e16-aab8-a9214d44a39b.png)
 
