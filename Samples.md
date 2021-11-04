@@ -32,7 +32,7 @@ The hand menu is another common and simple menu. It can hold several buttons and
 
 The clock menu prefab is an example of a menu that appears where a watch would normally be. By default it only appears on the left hand.
 
-![ClockMenu.gif](images/ClockMenu-ba557c09-22ce-4855-a07c-832121c4bfca.gif=400x240)
+![ClockMenu.gif](images/ClockMenu-ba557c09-22ce-4855-a07c-832121c4bfca.gif)
 
 ### Pinch Slider
 
