@@ -1,5 +1,7 @@
 # Bouvet Development Kit
 
+![Header.png](Header.png)
+
 ## Why?
 
 Bouvet Development Kit (BDK) is developed as an alternative to using Mixed Reality Toolkit (MRTK), which is a fairly demanding software used for the development of Augmented Reality applications to the HoloLens and HoloLens 2. BDK is a light-weight alternative to MRTK that simplifies and optimizes the development process of applications and reduces build times and compile times for developing on the HoloLens.
@@ -20,7 +22,7 @@ Fast facts:
 
 ## How to add BTK to Unity?
 
-Check out the [Readme](../blob/main/README.md)
+Check out the [Readme](../)
 
 ## How to add samples?
 
@@ -32,7 +34,7 @@ You can start with the overview of the [Software Architecture](Architecture) of 
 
 Alternatively you can look at the classes from the [Examples](Examples) package.
 
-If you want to get right into testing the toolkit check out the description of the [BTK HoloLens 2 Prefab](BTK-Hololens-2-Prefab).
+If you want to get right into testing the BDK check out the description of the [BTK HoloLens 2 Prefab](BTK-Hololens-2-Prefab).
 
 ## Terminology
 
@@ -43,7 +45,7 @@ If you want to get right into testing the toolkit check out the description of t
 
 ## TL;DR;
 
-Bouvet Toolkit replaces MRTK. To get started:
+Bouvet Development Kit replaces MRTK. To get started:
 
 1. Create a new scene and delete the camera.
 2. Add the [BTK Hololens 2 Prefab](BTK-Hololens-2-Prefab) to the scene.
