@@ -1,8 +1,8 @@
 # Overview of prefab
 
 The BTK Hololens 2 Prefab includes all the fundamental components of BDK. To make an application with BTK on HoloLens 2, all you need is to add this prefab to the scene. You then have to set the variables in the InputSettings script (in the inspector) and the FunctionalityCreator will generate the functionality for you. BTK Hololens 2 Prefab consists of two child objects: Hololens and InputManager. We will go through both of these below.
-![image.png](/.attachments/image-a2acdcb9-8f97-4cec-ac1c-b969b50b6a43.png)
-![image.png](/.attachments/image-6d26ae49-23cb-4abf-9185-cfbed1f8e334.png)
+![image.png](images/image-a2acdcb9-8f97-4cec-ac1c-b969b50b6a43.png)
+![image.png](images/image-6d26ae49-23cb-4abf-9185-cfbed1f8e334.png)
 
 ## Hololens object
 
