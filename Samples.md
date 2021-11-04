@@ -1,9 +1,22 @@
+- [Samples](#samples)
+  - [UI](#ui)
+    - [GlowInteractableButton](#glowinteractablebutton)
+    - [Floating Menu](#floating-menu)
+    - [Hand Menu](#hand-menu)
+    - [Clock Menu](#clock-menu)
+    - [Pinch Slider](#pinch-slider)
+    - [Color Slider](#color-slider)
+    - [Drape Menu](#drape-menu)
+  - [Holograms](#holograms)
+    - [Bounding box prefab](#bounding-box-prefab)
+    - [Bounding box frame prefab](#bounding-box-frame-prefab)
+    - [TwoHandInteractable](#twohandinteractable)
 
-# Adding Samples
+# Samples
 
 You can find the samples package in the Package Manager. There are three different sample packages.
 
-- UI Prefabs:  contains several different User Interface examples and menu systems.
+- UI Prefabs: contains several different User Interface examples and menu systems.
 - The first is Holograms, which has examples of how to use BTK to interact with 3d models.
 
 ![image.png](images/image-02fa5850-0c52-4b6a-b5cb-e25626cf85cf.png)
