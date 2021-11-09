@@ -1,6 +1,6 @@
 # Overview of prefab
 
-The BTK Hololens 2 Prefab includes all the fundamental components of BDK. To make an application with BTK on HoloLens 2, all you need is to add this prefab to the scene. You then have to set the variables in the InputSettings script (in the inspector) and the FunctionalityCreator will generate the functionality for you. BTK Hololens 2 Prefab consists of two child objects: Hololens and InputManager. We will go through both of these below.
+The BDK Hololens 2 Prefab includes all the fundamental components of BDK. To make an application with BDK on HoloLens 2, all you need is to add this prefab to the scene. You then have to set the variables in the InputSettings script (in the inspector) and the FunctionalityCreator will generate the functionality for you. BDK Hololens 2 Prefab consists of two child objects: Hololens and InputManager. We will go through both of these below.
 ![image.png](images/image-a2acdcb9-8f97-4cec-ac1c-b969b50b6a43.png)
 ![image.png](images/image-6d26ae49-23cb-4abf-9185-cfbed1f8e334.png)
 
@@ -49,4 +49,4 @@ The WASDMovement script allows the developer to "fly" the Hololens/Camera around
 
 ### SpatialCoordinateSystemAccess
 
-Many of the fundamental classes in Bouvet Development Kit require the SpatialCoordinateSystem to get access to input data from the HoloLens. Instead of generating this variable for each individual input source, this is instead generated as a static function accessible to all the different input sources in BTK.
+Many of the fundamental classes in Bouvet Development Kit require the SpatialCoordinateSystem to get access to input data from the HoloLens. Instead of generating this variable for each individual input source, this is instead generated as a static function accessible to all the different input sources in BDK.
