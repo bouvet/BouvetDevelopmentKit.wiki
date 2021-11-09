@@ -1,6 +1,6 @@
 # Introduction
 
-There are two main helper classes to help with development with BTK. These are ValueConverter and BdkLogger.
+There are two main helper classes to help with development with BDK. These are ValueConverter and BdkLogger.
 
 ## ValueConverter
 

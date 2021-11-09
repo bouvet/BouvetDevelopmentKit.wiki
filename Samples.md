@@ -1,7 +1,7 @@
 You can find the samples package in the Package Manager. There are three different sample packages.
 
 - UI Prefabs: contains several different User Interface examples and menu systems.
-- The first is Holograms, which has examples of how to use BTK to interact with 3d models.
+- The first is Holograms, which has examples of how to use BDK to interact with 3d models.
 
 ![image.png](images/image-02fa5850-0c52-4b6a-b5cb-e25626cf85cf.png)
 
@@ -9,7 +9,7 @@ You can find the samples package in the Package Manager. There are three differe
 
 ### GlowInteractableButton
 
-Interactable button is the main button component of BTK. It can be used to activate any piece of code attached to its OnClickEvent. The button glows when being targeted by fingers, interaction beam, head gaze and eye gaze (as long as they are toggled on in InputSettings). This button also comes in a round variety.
+Interactable button is the main button component of BDK. It can be used to activate any piece of code attached to its OnClickEvent. The button glows when being targeted by fingers, interaction beam, head gaze and eye gaze (as long as they are toggled on in InputSettings). This button also comes in a round variety.
 
 ![GlowInteractableButton.gif](images/InteractableButton-8cf85300-fa6e-4073-a729-c851f11e2540.gif)
 

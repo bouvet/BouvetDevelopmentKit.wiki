@@ -1,6 +1,6 @@
 # Introduction
 
-There are several structs and enums used in BTK. These are described here.
+There are several structs and enums used in BDK. These are described here.
 
 ## Storage structures
 
@@ -32,7 +32,7 @@ The InputSettings struct is explained [here](InputSettings).
 
 ### InputSourceKind
 
-InputSourceKind is an enum of the different input sources from BTK.
+InputSourceKind is an enum of the different input sources from BDK.
 
 ```csharp
     public enum InputSourceKind
@@ -51,7 +51,7 @@ There should be only one representation of each InputSourceKind.
 
 ### JointName
 
-There are 26 joints in a hand in BTK. These are defined by the enum below.
+There are 26 joints in a hand in BDK. These are defined by the enum below.
 
 ```csharp
     public enum JointName

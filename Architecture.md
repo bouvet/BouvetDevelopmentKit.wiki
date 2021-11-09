@@ -5,7 +5,7 @@ The description of the [Structs](Structs-and-enums) and [Helper classes](Helper-
 
 ## Application starts - InputManager
 
-[InputManager](InputManager) is the main class of the application and is the access point for the developer to get access to the different input methods and attach their own classes to the action listeners of BTK.
+[InputManager](InputManager) is the main class of the application and is the access point for the developer to get access to the different input methods and attach their own classes to the action listeners of BDK.
 
 [InputManager](InputManager) has a reference to [InputSettings](InputSettings) which can be changed in the Inspector and the user can toggle which input methods should be active:
 
