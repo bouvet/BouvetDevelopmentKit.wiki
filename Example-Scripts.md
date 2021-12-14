@@ -1,4 +1,4 @@
-There are several example scripts part of BDK. These can be separated into three different categories: Hands, voice, head gaze and eye gaze. Example classes are found in the [BDK Essentials](./BDK-Essentials.md) sample package.
+There are several example scripts part of BDK. These can be separated into three different categories: Hands, voice, head gaze and eye gaze. Example classes are found in the [BDK Essentials](./Essentials.md) sample package.
 
 <!-- TODO: update this page -->
 

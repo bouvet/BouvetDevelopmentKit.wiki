@@ -1,4 +1,4 @@
-To give you a head start developing HoloLens 2 applications, we have developed a set of functionalities that we call the "BDK Essentials. These include a set on usefull [scripts](./Example-Scripts.md) and examples on how to use them to make [Menus](#menus), [UI Elements](#ui-elements), the [BDK Hololens 2 Prefab](./BDK-Hololens-2-Prefab.md), and a [Sample scene](./BDK-Sample-Scene.md)
+To give you a head start developing HoloLens 2 applications, we have developed a set of functionalities that we call the "BDK Essentials. These include a set on usefull [scripts](./Example-Scripts.md) and examples on how to use them to make [Menus](#menus), [UI Elements](#ui-elements), the [BDK Hololens 2 Prefab](./BDK-Hololens-2-Prefab.md), and a [Sample scene](./Sample-Scene.md)
 
 You can find this as a samples package in the Package Manager.
 
@@ -41,7 +41,23 @@ The drape menu is a menu that is attached to the left hand and can be accessed b
 
 ### Overhand Menu
 
+## UI Elements
+
+### GlowInteractableButton
+
+Interactable button is the main button component of BDK. It can be used to activate any piece of code attached to its OnClickEvent. The button glows when being targeted by fingers, interaction beam, head gaze and eye gaze (as long as they are toggled on in InputSettings). This button also comes in a round variety.
+
+![GlowInteractableButton.gif](images/InteractableButton-8cf85300-fa6e-4073-a729-c851f11e2540.gif)
+
+### Pinch Slider
+
+The slider prefab is a grabbable object that can only be moved along one axis. It has a float output from 0 to 1 based on its position on the bracket. It can be set to snap to the points on the track. You can set the amount of dots the script PinchSlider attached at the base of the prefab.
+
+![Slider.gif](images/Slider-371efd87-627d-46da-bc3f-c00e0e045f89.gif)
+
 ## Holograms
+
+There are also a few useful holograms to help show bounding boxes on grabbable objects.
 
 ### Bounding box prefab
 
@@ -60,17 +76,3 @@ A prefab that shows an example of a hologram that gets a bounding box frame arou
 A generic prefab that shows the setup of a Hologram that can be interacted with with both hands. This example does not have a bounding box.
 
 ![image.png](images/image-44e1b4b9-9f7d-4287-86e3-c5fcdd45eeec.png)
-
-## UI Elements
-
-### GlowInteractableButton
-
-Interactable button is the main button component of BDK. It can be used to activate any piece of code attached to its OnClickEvent. The button glows when being targeted by fingers, interaction beam, head gaze and eye gaze (as long as they are toggled on in InputSettings). This button also comes in a round variety.
-
-![GlowInteractableButton.gif](images/InteractableButton-8cf85300-fa6e-4073-a729-c851f11e2540.gif)
-
-### Pinch Slider
-
-The slider prefab is a grabbable object that can only be moved along one axis. It has a float output from 0 to 1 based on its position on the bracket. It can be set to snap to the points on the track. You can set the amount of dots the script PinchSlider attached at the base of the prefab.
-
-![Slider.gif](images/Slider-371efd87-627d-46da-bc3f-c00e0e045f89.gif)
