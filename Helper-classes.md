@@ -40,7 +40,7 @@ Allows the user to log debug and exception logs to a text mesh pro object.
 
 ## SystemMessageController
 
-Allows to send messages to the user. These messages appear in front of the user and are dynamically timed and removed after a while.
+Allows to send notifications to the user. These messages appear in front of the user and are dynamically timed and removed after a while.
 
 ### AddMessage
 

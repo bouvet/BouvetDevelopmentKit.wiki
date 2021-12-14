@@ -4,23 +4,21 @@ The BDK Hololens 2 Prefab includes all the fundamental components of BDK. To mak
 
 ![image.png](images/image-a2acdcb9-8f97-4cec-ac1c-b969b50b6a43.png)
 
-![image.png](images/image-6d26ae49-23cb-4abf-9185-cfbed1f8e334.png)
-
 ## Hololens object
 
 Lets start with the Hololens object. The Hololens object has a normal Camera component and an Audio Listener. This camera is the users view into the application. This has been predefined to cull clear flags and work properly with the HoloLens. The Audio Listener component allows the user to hear audio played in the application. The application should only have this one Camera and this one Audio Listener. The Hololens object also holds a few custom scripts. Lets go over these.
 
 ### HololensTransformUpdate
 
-The HololensTransformUpdate script updates the position, rotation and forward vector of the Hololens each frame. Once it has updated these variables to its [Input Source](Structs-and-enums#InputSource) it calls the [OnHololensTransformUpdated](InputManager#OnHololensTransformUpdated) event in [InputManager](InputManager).
+The HololensTransformUpdate script updates the position, rotation and forward vector of the Hololens each frame. Once it has updated these variables to its [Input Source](Structs-and-enums#InputSource) it invokes the [OnHololensTransformUpdated](Input-Manager#OnHololensTransformUpdated) event. This script is added dynamically by the input manager.
 
 ### MouseInteractions
 
 MouseInteractions is a script that allows the developer to test certain functionality in the Unity Editor without having to build to the HoloLens. The MouseInteractions simulate the HoloLens as well as the right hand Interaction Beam. The controls and actions that can be done are listed below:
 
 - RMB (hold): Holding the Right Mouse Button allows rotating the camera around the Y-axis and X-axis.
-- LMB (click): Clicking the Left Mouse Button calls the [InvokeTapped](InputManager#InvokeTapped) function in [InputManager](InputManager). This is a great way to test buttons that can be Air Tapped.
-- LMB(hold): Holding the Left Mouse Button calls the [InvokeInputDown](InputManager#InvokeInputDown) function in [InputManager](InputManager) as well as the BeginInteraction function if the user is looking at an Interactable object. As long as the button is held, it will also update this Interactable object. Upon release MouseInteractions calls the [InvokeInputUp](InputManager#InvokeInputUp) function in [InputManager](InputManager). This is a great way to test grabbing and moving around objects directly in the Unity Editor.
+- LMB (click): Clicking the Left Mouse Button calls the [InvokeTapped](Input-Manager#InvokeTapped) function in [InputManager](Input-Manager). This is a great way to test buttons that can be Air Tapped.
+- LMB(hold): Holding the Left Mouse Button calls the [InvokeInputDown](Input-Manager#InvokeInputDown) function in [InputManager](Input-Manager) as well as the BeginInteraction function if the user is looking at an Interactable object. As long as the button is held, it will also update this Interactable object. Upon release MouseInteractions invokes the [InvokeInputUp](Input-Manager#InvokeInputUp) event. This is a great way to test grabbing and moving around objects directly in the Unity Editor.
 
 ### WASDMovement
 
@@ -31,19 +29,15 @@ The WASDMovement script allows the developer to "fly" the Hololens/Camera around
 - A: Move camera left.
 - D: Move camera right.
 
-### SystemMessageController
-
-[SystemMessageController](Helper-classes#SystemMessageController) is a class that allows the developer to send notification messages to the user of the application. These messages appear in front of the user and are dynamically timed and removed after a while. See its own page for more information.
-
 ### InputManager object
 
 ### InputManager
 
-[InputManager](InputManager) is the class that the developer uses to access the different input methods from the HoloLens 2.
+The [Input Manager](Input-Manager) is the class that the developer uses to access the different input methods from the HoloLens 2.
 
 ### InputSettings
 
-[InputSettings](InputSettings) is the class the developer uses to change which input sources and functionality is part of the application.
+[InputSettings](Input-Settings) is the class the developer uses to change which input sources and functionality is part of the application.
 
 ### FunctionalityCreator
 
