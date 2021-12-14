@@ -2,9 +2,9 @@
 
 There are two main helper classes to help with development with BDK. These are ValueConverter and BdkLogger.
 
-## ValueConverter
+## TypeHelpers
 
-ValueConverter is a static class that allows the developer to easily convert between Unity variables and System variables. The hand tracking input is based in the System framework and need to be converted to Unity variables to be used correctly in Unity.
+TypeHelpers is a static class that allows the developer to easily convert between Unity variables and System variables. The hand tracking input is based in the System framework and need to be converted to Unity variables to be used correctly in Unity.
 
 ### MakeUnityVector3
 
