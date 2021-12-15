@@ -1,8 +1,6 @@
-
-
 ## Installation via Git in UPM
 
-Open the Unity package manager and navigate to *"Add package from git URL..."*
+Open the Unity package manager and navigate to _"Add package from git URL..."_
 
  <!-- Add image for add from git thing -->
 
@@ -28,15 +26,13 @@ Now you can add some object to your scene and add the `Grabbable`, `Two-Hand-Gra
 
 ## Building for the HoloLens 2
 
-To build your app, click the `build` button in build settings and create a new folder for build output. This will generate a visual Studio solution that you can use to deploy your project. for more info on this see Microsoft's own [guide](https://docs.microsoft.com/en-us/windows/mixed-reality/develop/advanced-concepts/using-visual-studio?tabs=hl2).
+To build your app, click the `build` button in build settings and create a new folder for build output. This will generate a Visual Studio solution that you can use to deploy your project. for more info on this see Microsoft's own [guide](https://docs.microsoft.com/en-us/windows/mixed-reality/develop/advanced-concepts/using-visual-studio?tabs=hl2).
 
 Set configuration to release, platform to ARM 64 and run on Device
 
 Connect your HoloLens to the PC and go to Debug > Start without debugging
-	Visual studio will now build and run your project on the HoloLens 
-	
+Visual Studio will now build and run your project on the HoloLens
 You might have to Set your HoloLens to developer mode and get a PIN code from it to allow building and running.
-	
-for more detailed information on building from visual studio, see: https://docs.microsoft.com/en-us/windows/mixed-reality/develop/advanced-concepts/using-visual-studio?tabs=hl2
+for more detailed information on building from Visual Studio, see: https://docs.microsoft.com/en-us/windows/mixed-reality/develop/advanced-concepts/using-visual-studio?tabs=hl2
 
 Note, some settings might differ between MRTK and BDK here. chaek out this README, the wiki, or [contact us](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Contact-Us) if there is anything you are wondering about
