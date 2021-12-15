@@ -4,9 +4,29 @@ The BDK Hololens 2 Prefab includes all the fundamental components of BDK. To mak
 
 ![image.png](images/image-a2acdcb9-8f97-4cec-ac1c-b969b50b6a43.png)
 
+
+### InputManager object
+Lets start with the InputManager object. This holds the basis for all the interaction functionality in BDK. 
+
+### InputManager
+
+The [Input Manager](Input-Manager) is the class that the developer uses to access the different input methods from the HoloLens 2.
+
+### InputSettings
+
+[InputSettings](Input-Settings) is the class the developer uses to change which input sources and functionality is part of the application.
+
+### FunctionalityCreator
+
+[Functionality Creator](Functionality-Creator) is the class that creates and destroys prefabs based on the settings set in InputSettings.
+
+### SpatialCoordinateSystemAccess
+
+Many of the fundamental classes in Bouvet Development Kit require the SpatialCoordinateSystem to get access to input data from the HoloLens. Instead of generating this variable for each individual input source, this is instead generated as a static function accessible to all the different input sources in BDK.
+
 ## Hololens object
 
-Lets start with the Hololens object. The Hololens object has a normal Camera component and an Audio Listener. This camera is the users view into the application. This has been predefined to cull clear flags and work properly with the HoloLens. The Audio Listener component allows the user to hear audio played in the application. The application should only have this one Camera and this one Audio Listener. The Hololens object also holds a few custom scripts. Lets go over these.
+Next is the Hololens object. The Hololens object has a normal Camera component and an Audio Listener. This camera is the users view into the application. This has been predefined to cull clear flags and work properly with the HoloLens. The Audio Listener component allows the user to hear audio played in the application. The application should only have this one Camera and this one Audio Listener. The Hololens object also holds a few custom scripts. Lets go over these.
 
 ### HololensTransformUpdate
 
@@ -29,20 +49,3 @@ The WASDMovement script allows the developer to "fly" the Hololens/Camera around
 - A: Move camera left.
 - D: Move camera right.
 
-### InputManager object
-
-### InputManager
-
-The [Input Manager](Input-Manager) is the class that the developer uses to access the different input methods from the HoloLens 2.
-
-### InputSettings
-
-[InputSettings](Input-Settings) is the class the developer uses to change which input sources and functionality is part of the application.
-
-### FunctionalityCreator
-
-[Functionality Creator](Functionality-Creator) is the class that creates and destroys prefabs based on the settings set in InputSettings.
-
-### SpatialCoordinateSystemAccess
-
-Many of the fundamental classes in Bouvet Development Kit require the SpatialCoordinateSystem to get access to input data from the HoloLens. Instead of generating this variable for each individual input source, this is instead generated as a static function accessible to all the different input sources in BDK.
