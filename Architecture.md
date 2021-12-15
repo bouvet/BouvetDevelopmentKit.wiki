@@ -5,9 +5,9 @@ The description of the [Structs](Structs-and-enums) and [Helper classes](Helper-
 
 ## Application starts - InputManager
 
-[InputManager](InputManager) is the main class of the application and is the access point for the developer to get access to the different input methods and attach their own classes to the action listeners of BDK.
+[InputManager](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager) is the main class of the application and is the access point for the developer to get access to the different input methods and attach their own classes to the action listeners of BDK.
 
-[InputManager](InputManager) has a reference to [InputSettings](InputSettings) which can be changed in the Inspector and the user can toggle which input methods should be active:
+[InputManager](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager) has a reference to [InputSettings](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Settings) which can be changed in the Inspector and the user can toggle which input methods should be active:
 
 ![image.png](images/image-6c4c4d27-4cbc-44d0-8738-897690fdf804.png)
 
