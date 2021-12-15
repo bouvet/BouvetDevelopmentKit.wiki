@@ -81,6 +81,6 @@ A prefab that shows an example of a hologram that gets a bounding box frame arou
 
 ### TwoHandInteractable
 
-A generic prefab that shows the setup of a Hologram that can be interacted with with both hands. This example does not have a bounding box.
+A generic prefab that shows the setup of a Hologram that can be interacted with both hands. This example does not have a bounding box.
 
 ![image.png](images/BDK_08_Prefabs_TwoHandInteractable_02.gif)
