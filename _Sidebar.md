@@ -12,10 +12,10 @@
 
 <details><summary>Essentials</summary>
 
+- [Sample Scene](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Essentials#sample-scene)
 - [Menus](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Essentials#menus)
 - [UI Elements](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Essentials#ui-elements)
 - [BDK Hololens 2 Prefab](https://github.com/bouvet/BouvetDevelopmentKit/wiki/BDK-Hololens-2-prefab)
-- [Sample Scene](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Essentials#sample-scene)
 
 </details>
 
