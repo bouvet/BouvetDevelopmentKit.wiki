@@ -9,11 +9,11 @@ Hover light and proximity light sets variables that allow the material to react 
 
 ### Rounded Corners
 Allows you to get rounded corners on your panels or buttons.
-![Header.png](images/RoundedCorners.gif)
+![Rounded Corners](https://raw.githubusercontent.com/wiki/bouvet/BouvetDevelopmentKit/images/RoundedCorners.gif)
 
 ### Border
 Border variables allows you to create a border around the edges of your material. These can also be set to interact 
 
 ## Color Profile
 Getting the right colors for your application can be difficult. Colors might look quite different on your monitor as apposed to on the HoloLens, as the HoloLens has a transparent screen. To account for this we have added a simple prefab that allows you to tweak the colors in the HoloLens until you are satisfied with the result. 
-![Header.png](images/ColorSlider.PNG)
+![Color Slider](https://raw.githubusercontent.com/wiki/bouvet/BouvetDevelopmentKit/images/ColorSlider.PNG)
