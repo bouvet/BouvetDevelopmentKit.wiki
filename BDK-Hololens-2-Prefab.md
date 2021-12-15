@@ -10,7 +10,7 @@ Lets start with the InputManager object. This holds the basis for all the intera
 
 ### InputManager
 
-The [Input Manager](Input-Manager) is the class that the developer uses to access the different input methods from the HoloLens 2.
+[Input Manager](Input-Manager) is the class that the developer uses to access the different input methods from the HoloLens 2.
 
 ### InputSettings
 
