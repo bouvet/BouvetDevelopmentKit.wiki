@@ -12,11 +12,11 @@ An Input Source is a struct that the important information of each input source.
     public class InputSource
     {
         public InputSourceKind inputSourceKind;
-        public System.Numerics.Vector3 worldPosition;
-        public System.Numerics.Quaternion worldRotation;
-        public System.Numerics.Vector3 forwardVector;
+        public Vector3 worldPosition;
+        public Quaternion worldRotation;
+        public Vector3 forwardVector;
         public string message;
-        public int collidedObjectIdentifier;
+        public GameObject collidedObject;
         public float pinchDistance;
         public bool active;
     }
@@ -37,13 +37,17 @@ InputSourceKind is an enum of the different input sources from BDK.
 ```csharp
     public enum InputSourceKind
     {
-        HandLeft = 0,
-        HandRight = 1,
-        Gaze = 2,
-        InteractionBeamLeft = 3,
-        InteractionBeamRight = 4,
-        Voice = 5,
-        None = 6
+        None = 0,
+        HandLeft = 1,
+        HandRight = 2,
+        EyeGaze = 4,
+        HeadGaze = 8,
+        InteractionBeamLeft = 16,
+        InteractionBeamRight = 32,
+        Voice = 64,
+        Hololens = 128,
+        IndexFingerRight = 256,
+        IndexFingerLeft = 512
     }
 ```
 
@@ -85,21 +89,6 @@ There are 26 joints in a hand in BDK. These are defined by the enum below.
     }
 ```
 
-### HandRotationState
-
-Enum of the different hand rotation states. This is seen from the perspective of the HoloLens. i.e. Palm facing towards HoloLens will have HandRotationState.Towards.
-
-```csharp
-    public enum HandRotationState
-    {
-        NotFound = 0,
-        SlightlyAway = 1,
-        SlightlyTowards = 2,
-        Towards = 3,
-        Away = 4
-    }
-```
-
 ### CursorState
 
 Enum of the different visual states of the cursors.
@@ -125,6 +114,18 @@ Enum of the different hand interaction an object can allow.
         None = 0,
         Right = 1,
         Left = 2,
-        Both = 3
+        Everything = 3
+    }
+```
+
+### ButtonInteractionBeamMode
+Enum for the different air tap interactions for buttons
+```csharp
+    public enum ButtonInteractionBeamMode
+    {
+        None = 0,
+        OnInputDown = 1,
+        OnInputUp = 2,
+        OnInputUpLocked = 3
     }
 ```
