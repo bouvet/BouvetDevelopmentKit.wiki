@@ -5,7 +5,7 @@ The BDK Hololens 2 Prefab includes all the fundamental components of BDK. To mak
 ![image.png](images/image-a2acdcb9-8f97-4cec-ac1c-b969b50b6a43.png)
 
 
-### InputManager object
+## InputManager object
 Lets start with the InputManager object. This holds the basis for all the interaction functionality in BDK. 
 
 ### InputManager
