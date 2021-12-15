@@ -26,7 +26,7 @@ To get started using BDK, check out the [getting started](https://github.com/bou
 
 ## Contributing
 
-We would be delighted if you would like to contribute to BDK. Have a look at the [Contributors guide](https://github.com/bouvet/BouvetDevelopmentKit/CONTRIBUTING.md) and feel free to browse through the wiki to learn the basics of how BDK works. 
+We would be delighted if you would like to contribute to BDK. Have a look at the [Contributors guide](https://github.com/bouvet/BouvetDevelopmentKit/blob/main/CONTRIBUTING.md) and feel free to browse through the wiki to learn the basics of how BDK works. 
 You can start with the overview of the [Software Architecture](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Architecture) of BDK, or have a look at the [Input Manager](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager) and [Input Settings](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Settings).
 We would also love to have more prefabs and functionalities added to the [BKD Essentials](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Essentials)
 If you want to get right into testing the BDK check out the description of the [BDK HoloLens 2 Prefab](https://github.com/bouvet/BouvetDevelopmentKit/wiki/BDK-Hololens-2-Prefab).
