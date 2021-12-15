@@ -7,7 +7,7 @@ BdkLogger is a static class that allows the developer to log debug, warning and 
 
 ### Log
 
-Log allows the developer to log any information they want. The log is passed a LogSeverity parameter which allows the logs to be filtered by severity if desired.
+Log allows the developer to log any information they want. The log may be passed a LogSeverity parameter which allows the logs to be filtered by severity if desired.
 
 ### LogException
 
