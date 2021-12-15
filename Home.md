@@ -1,6 +1,6 @@
-# Bouvet Development Kit
-
 ![Header.png](https://github.com/bouvet/BouvetDevelopmentKit/wiki/images/Header.png)
+
+# Bouvet Development Kit
 
 Bouvet Development Kit (BDK) is a light-weight alternative to MRTK that simplifies and optimizes the development process of applications and reduces build times and compile times when developing for the HoloLens 2.
 
