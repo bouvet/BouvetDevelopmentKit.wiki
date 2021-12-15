@@ -39,4 +39,4 @@ You might have to Set your HoloLens to developer mode and get a PIN code from it
 	
 for more detailed information on building from visual studio, see: https://docs.microsoft.com/en-us/windows/mixed-reality/develop/advanced-concepts/using-visual-studio?tabs=hl2
 
-Note, some settings might differ between MRTK and BDK here. chaek out this README, the wiki, or [contact us (DEAD LINK)]() if there is anything you are wondering about
+Note, some settings might differ between MRTK and BDK here. chaek out this README, the wiki, or [contact us](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Contact-Us) if there is anything you are wondering about
