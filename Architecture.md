@@ -1,6 +1,6 @@
 Bouvet Development Kit has an architecture separated into several sections. The goal of the development kit has been to separate it as much as possible from Unity to not be broken by later updates. Lets go through each of the parts of the main architecture seen in the picture below. See the color coding of the different classes and structs in the bottom left.
-![image.png](images/arc-dark.png#gh-dark-mode-only)
-![image.png](images/arc-light.png#gh-light-mode-only)
+[![image.png](https://raw.githubusercontent.com/wiki/bouvet/BouvetDevelopmentKit/images/arc-dark.png#gh-dark-mode-only)](#gh-dark-mode-only)
+[![image.png](https://raw.githubusercontent.com/wiki/bouvet/BouvetDevelopmentKit/images/arc-light.png#gh-light-mode-only)](#gh-light-mode-only)
 
 The description of the [Structs](Structs-and-enums) and [Helper classes](Helper-classes) are on their own pages. [SpatialMappingObserver](SpatialMappingObserver) also has its own page.
 
