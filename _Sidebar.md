@@ -17,6 +17,8 @@
 
 </details>
 
+[Contact Us](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Conatact-Us)
+
 <details><summary>Functionalities</summary>
 
 - Interaction 
