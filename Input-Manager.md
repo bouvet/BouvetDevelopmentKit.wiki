@@ -1,6 +1,6 @@
 # Introduction
 
-Input Manager is the most important class in BDK. Its the class the developer will work with the most. This page outlines the most important events, actions and functions in InputManager.
+Input Manager is one of the most important classes in BDK. It is responsible for handling all events related to input and manupulation of objects in the scene. This page outlines the most important events, actions and functions in InputManager.
 
 Below is a description of the different ones.
 
