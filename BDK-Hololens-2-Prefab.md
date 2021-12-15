@@ -24,6 +24,9 @@ Lets start with the InputManager object. This holds the basis for all the intera
 
 Many of the fundamental classes in Bouvet Development Kit require the SpatialCoordinateSystem to get access to input data from the HoloLens. Instead of generating this variable for each individual input source, this is instead generated as a static function accessible to all the different input sources in BDK.
 
+### CursorManager
+Cursor manager keeps control of which cursors should be active at any given time. 
+
 ## Hololens object
 
 Next is the Hololens object. The Hololens object has a normal Camera component and an Audio Listener. This camera is the users view into the application. This has been predefined to cull clear flags and work properly with the HoloLens. The Audio Listener component allows the user to hear audio played in the application. The application should only have this one Camera and this one Audio Listener. The Hololens object also holds a few custom scripts. Lets go over these.
@@ -49,3 +52,5 @@ The WASDMovement script allows the developer to "fly" the Hololens/Camera around
 - A: Move camera left.
 - D: Move camera right.
 
+### TrackedPoseDriver
+Required component to track the HoloLens in the new XR Plug-in Management system.
