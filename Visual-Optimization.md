@@ -16,3 +16,4 @@ Border variables allows you to create a border around the edges of your material
 
 ## Color Profile
 Getting the right colors for your application can be difficult. Colors might look quite different on your monitor as apposed to on the HoloLens, as the HoloLens has a transparent screen. To account for this we have added a simple prefab that allows you to tweak the colors in the HoloLens until you are satisfied with the result. 
+[ColorSlider.PNG](images/ColorSlider.PNG)
