@@ -1,4 +1,4 @@
-To give you a head start developing HoloLens 2 applications, we have developed a set of functionalities that we call the "BDK Essentials. These include a set on usefull [scripts](./Example-Scripts.md) and examples on how to use them to make [Menus](#menus), [UI Elements](#ui-elements), the [BDK Hololens 2 Prefab](./BDK-Hololens-2-Prefab.md), and a [Sample scene](#sample-scene)
+To give you a head start developing HoloLens 2 applications, we have developed a set of functionalities that we call the "BDK Essentials. These include a set on usefull [scripts](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Example-Scripts) and examples on how to use them to make [Menus](#menus), [UI Elements](#ui-elements), the [BDK Hololens 2 Prefab](https://github.com/bouvet/BouvetDevelopmentKit/wiki/BDK-Hololens-2-Prefab), and a [Sample scene](#sample-scene)
 
 You can find this as a samples package in the Package Manager.
 
