@@ -17,7 +17,6 @@
 
 </details>
 
-[Contact Us](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Conatact-Us)
 
 <details><summary>Functionalities</summary>
 
@@ -32,3 +31,5 @@
 - [Color profile](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Visual-Optimization#color-profile)
 
 </details>
+
+[Contact Us](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Conatct-Us)
