@@ -8,6 +8,8 @@ You can find this as a samples package in the Package Manager.
 
 The sample scene is a great starting point for testing BDK and a good testbed for developers of BDK. It contains the various different sample menus and is quick and easy to build.
 
+![SampleScene.png](images/SampleScene.png)
+
 ## Menus
 
 ### Floating Menu
