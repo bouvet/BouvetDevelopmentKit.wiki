@@ -28,7 +28,7 @@ Is called whenever a hand starts pinching.
 
 ### OnManipulationStarted
 
-Is called when a hand pinches down for more than an amount set by the [Input Settings](InputSettings) AirTap variable. Recommended time is 0.2 seconds.
+Is called when a hand pinches down.
 
 ### OnManipulationUpdated
 
