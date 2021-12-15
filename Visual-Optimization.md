@@ -9,7 +9,7 @@ Hover light and proximity light sets variables that allow the material to react 
 
 ### Rounded Corners
 Allows you to get rounded corners on your panels or buttons.
-![Header.png](images/RoundedCorners.gif)
+[RoundedCorners.gif](images/RoundedCorners.gif)
 
 ### Border
 Border variables allows you to create a border around the edges of your material. These can also be set to interact 
