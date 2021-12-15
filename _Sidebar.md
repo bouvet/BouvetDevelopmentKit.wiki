@@ -1,7 +1,9 @@
 [Home](https://github.com/bouvet/BouvetDevelopmentKit/wiki)
 
+
 <details><summary>Basics</summary>
 
+- [Getting Started](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Getting-started)
 - [Architecture](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Architecture)
 - [Input Manager](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager)
 - [Input Settings](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Settings)
