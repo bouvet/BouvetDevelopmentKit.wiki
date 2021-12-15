@@ -20,7 +20,10 @@ Supply the following URL:
 
 ## Create your scene
 
-To start creating with BDK, you need to add the `BDK Hololens 2 Prefab` ([read more](https://github.com/bouvet/BouvetDevelopmentKit/wiki/BDK-Hololens-2-prefab)) to your scene. You can find it by searching in the packages folder. Next find the `InputManager` game object in the hierarchy of the prefab and enable the input options you want to use. We usually use at least `Use Hand Tracking`, `Allow Manipulation`, and `Use Interaction Beams`.
+To start creating with BDK, you need to add the `BDK Hololens 2 Prefab` ([read more](https://github.com/bouvet/BouvetDevelopmentKit/wiki/BDK-Hololens-2-prefab)) to your scene.\
+You can find it by searching in the packages folder. (Packages/Bouvet Development Kit/Prefabs) Or by adding the BDK samples through the Package Manager.\
+Next find the `InputManager` game object in the hierarchy of the prefab and enable the input options you want to use.\
+We usually use at least `Use Hand Tracking`, `Allow Manipulation`, and `Use Interaction Beams`.
 
 Now you can add some object to your scene and add the `Grabbable`, `Two-Hand-Grabbable`, or `Interactable` scripts to them to start adding in functionality to your project. You can also add [BDK Essentials](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Essentials) to find a few nifty menus and buttons.
 
