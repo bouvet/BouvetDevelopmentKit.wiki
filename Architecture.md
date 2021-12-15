@@ -1,7 +1,7 @@
-Bouvet Development Kit has an architecture separated into several sections. The goal of the development kit has been to separate it as much as possible from Unity to not be broken by later updates. Lets go through each of the parts of the main architecture seen in the picture below. See the color coding of the different classes and structs in the bottom left.
+Bouvet Development Kit has an architecture separated editor and runtime. In the editor, the user toggles features in the [InputSettings](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Settings) script and the Functionality creator adds and removes the relevant game objects to the scene. When the application starts, the [InputManager](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager) class sets up the different input methods. During runtime these input methods call events in Input Manager when their call-parameters are met. The user listens to these events in Input Manager.
 ![image.png](images/arc-dark.png)
 
-The description of the [Structs](Structs-and-enums) and [Helper classes](Helper-classes) are on their own pages. [SpatialMappingObserver](SpatialMappingObserver) also has its own page.
+There are several the [Structs](Structs-and-enums) and [Helper classes](Helper-classes) as well. See [SpatialMappingObserver](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Spatial-Mapping) to see how BDK deals with spatial mapping.
 
 ## Application starts - InputManager
 
