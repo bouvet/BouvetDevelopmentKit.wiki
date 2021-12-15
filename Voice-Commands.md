@@ -16,7 +16,7 @@ private void ActionToCallWhenRecognized()
 }
 ```
 
-The second way is to send a command to listen for, but listen for the OnPhraseRecognized event. This is useful if you require several scripts to respond to the same command.
+The second way is to send a command to listen for, but listen for the `OnPhraseRecognized` event. This is useful if you require several scripts to respond to the same command.
 
 ```
 string commandToListenFor = "command";
