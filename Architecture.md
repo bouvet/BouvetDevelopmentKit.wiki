@@ -11,60 +11,54 @@ The description of the [Structs](Structs-and-enums) and [Helper classes](Helper-
 
 ![image.png](images/image-6c4c4d27-4cbc-44d0-8738-897690fdf804.png)
 
-Based on the input the developer inputs, InputManager will set up InputManagerInternal that sets up the different input methods: Hand tracking, voice recognition and eye tracking.
-
-## Generating input methods - InputManagerInternal
+Based on the input the developer inputs, InputManager will set up the different input methods: Hand tracking, voice recognition and eye tracking.
 
 ### Hand tracking
 
-Based on the settings in InputSettings, InputManagerInternal can set up hand tracking. Here is a short description of the different classes set up:
+Based on the settings in InputSettings, InputManager can set up hand tracking. Here is a short description of the different classes set up:
 
-- HandGestureListenerInternal: This class **sets up** the internal event functions for dealing with hand tracking input. It also sets up HandGestureListener.
 - HandGestureListener: This class **calls** many of the event functions for dealing with hand tracking input. It also sets up HandJointController.
 - HandJointController: This class updates each individual joints in both hands each frame.
 
 If hand tracking is enabled in InputSettings these three classes will trigger the following events from InputManager if their requirements are met:
 
-- [OnSourceFound](InputManager#OnSourceFound)
-- [OnSourceLost](InputManager#OnSourceLost)
-- [OnInputUp](InputManager#OnInputUp)
-- [OnInputUpdated](InputManager#OnInputUpdated)
-- [OnInputDown](InputManager#OnInputDown)
-- [OnTapped](InputManager#OnTapped)
-- [OnManipulationStarted](InputManager#OnManipulationStarted)
-- [OnManipulationUpdated](InputManager#OnManipulationUpdated)
-- [OnManipulationEnded](InputManager#OnManipulationEnded)
-- [OnProximityStarted](InputManager#OnProximityStarted)
-- [OnProximityUpdated](InputManager#OnProximityUpdated)
-- [OnProximityEnded](InputManager#OnProximityEnded)
+- [OnSourceFound](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager#onsourcefound)
+- [OnSourceLost](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager#onsourcelost)
+- [OnInputUp](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager#oninputup)
+- [OnInputUpdated](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager#oninputupdated)
+- [OnInputDown](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager#oninputdown)
+- [OnManipulationStarted](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager#onmanipulationstarted)
+- [OnManipulationUpdated](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager#onmanipulationupdated)
+- [OnManipulationEnded](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager#onmanipulationended)
+- [OnProximityStarted](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager#onproximitystarted)
+- [OnProximityUpdated](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager#onproximityupdated)
+- [OnProximityEnded](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager#onproximityended)
 
 Each of these events contains an [InputSource](Structs-and-enums#InputSource) as part of their parameters.
 
 ### Voice recognition
 
-Based on the settings in InputSettings, InputManagerInternal can set up voice recognition. Here is a short description of the different classes set up:
+Based on the settings in InputSettings, InputManager can set up voice recognition. Here is a short description of the class set up:
 
-- KeywordListenerInternal: This class sets up the internal event functions for dealing with voice recognition input. It also sets up KeywordListener.
-- KeywordListener: This class calls the internal event functions for dealing with voice input. It holds a ConcurrentDictionary that holds the key phrases and their connected action. It listens for voice input and responds in kind.
+- KeywordListener: This class calls the event functions for dealing with voice input. It holds a ConcurrentDictionary that holds the key phrases and their connected action. It listens for voice input and responds in kind.
 
 If voice recognition is enabled and a command is recognized, the KeywordListener will invoke the corresponding action and trigger the following event:
 
-- [OnPhraseRecognized](InputManager#OnPhraseRecognized)
+- [OnPhraseRecognized](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager#onphraserecognized)
 
 This event contains an [InputSource](Structs-and-enums#InputSource) as part of its parameters.
 
 ### Eye tracking
 
-Based on the settings in InputSettings, InputManagerInternal can set up eye tracking. Here is a short description of the different classes set up:
+Based on the settings in InputSettings can set up eye tracking. Here is a short description of the different classes set up:
 
-- EyeGazeListenerInternal: This class sets up the internal event functions for dealing with eye tracking input. It also sets up EyeGazeListener.
-- EyeGazeListener: This class calls the internal event functions for dealing with eye tracking input.
+- EyeGazeListener: This class calls the event functions for dealing with eye tracking input.
 
 If eye tracking is enabled and the eyes are properly calibrated, the EyeGazeListener will invoke the corresponding actions and trigger the following event:
 
-- [OnGazeEnter](InputManager#OnGazeEnter)
-- [OnGazeUpdate](InputManager#OnGazeUpdate)
-- [OnGazeExit](InputManager#OnGazeExit)
+- [OnGazeEnter](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager#ongazeenter)
+- [OnGazeUpdate](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager#ongazeupdate)
+- [OnGazeExit](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager#ongazeexit)
 
 Each of these events contains an [InputSource](Structs-and-enums#InputSource) as part of their parameters.
 
@@ -72,6 +66,6 @@ Each of these events contains an [InputSource](Structs-and-enums#InputSource) as
 
 Based on the settings in InputSettings, head tracking functionality will be enabled. If head tracking is enabled, a script called HololensTransformUpdate is added to the HoloLens gameobject. This script will call the following event in InputManager:
 
-- [OnHololensTransformUpdated](InputManager#OnHololensTransformUpdated)
+- [OnHololensTransformUpdated](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Input-Manager#onhololenstransformupdated)
 
 This event contains an [InputSource](Structs-and-enums#InputSource) as part of its parameters.
