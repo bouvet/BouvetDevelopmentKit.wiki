@@ -34,4 +34,4 @@
 
 </details>
 
-[Contact Us](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Contact-Us)
+[Contact Us](https://github.com/bouvet/BouvetDevelopmentKit#contact-information)
