@@ -36,4 +36,4 @@ Connect your HoloLens to the PC and go to Debug > Start without debugging
 Visual Studio will now build and run your project on the HoloLens. You might have to set your HoloLens to developer mode and receive a PIN code from it to allow building and running.
 For more detailed information regarding building from Visual Studio, see: https://docs.microsoft.com/en-us/windows/mixed-reality/develop/advanced-concepts/using-visual-studio?tabs=hl2
 
-Note, some settings might differ between MRTK and BDK here. Check out this README, the wiki, or [contact us](https://github.com/bouvet/BouvetDevelopmentKit#contact-information) if there is anything you are wondering about
+Note, some settings might differ between MRTK and BDK here. Check out this README, the wiki, or [contact us](https://github.com/bouvet/BouvetDevelopmentKit#contact-information) if there is anything you are curious about
