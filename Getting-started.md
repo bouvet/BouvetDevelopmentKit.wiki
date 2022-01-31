@@ -14,15 +14,14 @@ Supply the following URL:
 
 1. Go to build settings `(Ctrl + Shift + B)` and switch to the Universal Windows Platform. Then set target device to HoloLens and target architecture to ARM64.
 
-2. Next go into Player Settings and under Other settings there is a setting called `Active Input Handling` that should be set to `Input System Package (New)`.
+2. Next, go into Player Settings and under Other settings there is a setting called `Active Input Handling` that should be set to `Input System Package (New)`.
 
 3. Finally, you need to go to the `XR Plug-in Management` tab in the Player Settings and enable `Windows Mixed Reality`.
 
 ## Create your scene
 
-To start creating with BDK, you need to add the `BDK Hololens 2 Prefab` ([read more](https://github.com/bouvet/BouvetDevelopmentKit/wiki/BDK-Hololens-2-prefab)) to your scene.\
-You can find it by searching in the packages folder. (Packages/Bouvet Development Kit/Prefabs) Or by adding the BDK samples through the Package Manager.\
-Next find the `InputManager` game object in the hierarchy of the prefab and enable the input options you want to use.\
+To start creating with BDK, you need to add the `BDK Hololens 2 Prefab` ([read more](https://github.com/bouvet/BouvetDevelopmentKit/wiki/BDK-Hololens-2-prefab)) to your scene. You can find it by searching in the packages folder (Packages/Bouvet Development Kit/Prefabs), or by adding the BDK samples through the Package Manager.\
+Next, find the `InputManager` game object in the hierarchy of the prefab and enable the input options you want to use.\
 We usually use at least `Use Hand Tracking`, `Allow Manipulation`, and `Use Interaction Beams`.
 
 Now you can add some object to your scene and add the `Grabbable`, `Two-Hand-Grabbable`, or `Interactable` scripts to them to start adding in functionality to your project. You can also add [BDK Essentials](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Essentials) to find a few nifty menus and buttons.
