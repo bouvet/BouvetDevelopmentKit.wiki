@@ -26,6 +26,8 @@ We prefer to use `Use Hand Tracking`, `Allow Manipulation`, and `Use Interaction
 
 You can now add the `Grabbable`, `Two-Hand-Grabbable` or `Interactable` script to objects in you scene to provide functionality. You can also add [BDK Essentials](https://github.com/bouvet/BouvetDevelopmentKit/wiki/Essentials) to find a few nifty menus and buttons.
 
+_Remmember to add the correct capabilities for what functionality you are accessing, like microphone, webcam, spatialperception etc. You can find it under `Player`-> `Publishing Settings` -> `Capabilities `_
+
 ## Building for the HoloLens 2
 
 To build your app, click the `build` button in build settings and create a new folder for build output. This will generate a Visual Studio solution that you can use to deploy your project. For more info see Microsoft's own [guide](https://docs.microsoft.com/en-us/windows/mixed-reality/develop/advanced-concepts/using-visual-studio?tabs=hl2).
