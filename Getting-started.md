@@ -16,7 +16,9 @@ Supply the following URL:
 
 2. Next, go into Player Settings and under Other settings there is a setting called `Active Input Handling` that should be set to `Input System Package (New)`.
 
-3. Finally, you need to go to the `XR Plug-in Management` tab in the Player Settings and enable `Windows Mixed Reality`.
+3. Add `Capabilities` in Player settings, Webcam and Microphone needs to be active for Recording and photo capture to work.
+
+4. Finally, you need to go to the `XR Plug-in Management` tab in the Player Settings and enable `Windows Mixed Reality`.
 
 ## Create your scene
 
